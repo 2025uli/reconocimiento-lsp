@@ -1,4 +1,3 @@
-# Reconocimiento-lsp
 # Reconocimiento de Lengua de Señas Peruana (LSP)
 
 Proyecto del curso Inteligencia Artificial Aplicada – Universidad de Lima (Grupo 07).
